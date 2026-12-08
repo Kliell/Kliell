@@ -45,15 +45,9 @@ Desenvolvedor FullStack com foco em **Banco de dados SQL, Python e serviços AWS
 ## Certificações e Cursos
 <!-- Você pode colocar badges do Credly, DIO, Alura, Coursera ou listas -->
 <p align="left">
-  <a href="LINK_DO_CERTIFICADO_1" target="_blank">
-    <img src="URL_BADGE_1" alt="Cisco Ethical Hacker" height="120" />
-  </a>
-  <a href="LINK_DO_CERTIFICADO_2" target="_blank">
-    <img src="URL_BADGE_2" alt="Cisco Python Essentials 2" height="120" />
-  </a>
-  <a href="LINK_DO_CERTIFICADO_3" target="_blank">
-    <img src="URL_BADGE_3" alt="Microsoft Excel Associate" height="120" />
-  </a>
+    <img src="./assets/ethical-hacker.png" alt="Cisco Ethical Hacker" height="120" />
+    <img src="./assets/python-essentials-2.png" alt="Cisco Python Essentials 2" height="120" />
+    <img src="./assets/microsoft-office-specialist-excel-associate-microsoft-365-apps.png" alt="Microsoft Excel Associate" height="120" />
 </p>
 <details>
 <summary><b>Ver demais cursos e formações</b></summary>
@@ -70,11 +64,11 @@ Desenvolvedor FullStack com foco em **Banco de dados SQL, Python e serviços AWS
 ## Contato
 <!-- [![LinkedIn](https://shields.io)](https://linkedin.com) -->
 <p align="left">
-  <a href="https://github.com/SEU_USUARIO" target="_blank" rel="noopener noreferrer">
-    <img src="URL_DO_ICONE_GITHUB" alt="GitHub" width="48" height="48" />
+  <a href="https://github.com/Kliell" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/github-svgrepo-com.svg" alt="GitHub" width="48" height="48" />
   </a>
-  <a href="mailto:seuemail@exemplo.com">
-    <img src="URL_DO_ICONE_EMAIL" alt="E-mail" width="48" height="48" />
+  <a href="mailto:kevincamposliell@gmail.com">
+    <img src="./assets/gmail-svgrepo-com.svg" alt="E-mail" width="48" height="48" />
   </a>
 </p>
 
