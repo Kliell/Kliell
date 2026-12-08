@@ -6,7 +6,7 @@
 
 Desenvolvedor FullStack com foco em **Banco de dados SQL, Python e serviços AWS**. Tenho formação em Desenvolvimento de Sistemas (Técnico) e experiência/interesse em elétrica e infraestrutura de hardware.
 
----
+![Linha Neon](./assets/linha-neon.svg)
 
 ## Projetos em Destaque
 
@@ -27,7 +27,7 @@ Desenvolvedor FullStack com foco em **Banco de dados SQL, Python e serviços AWS
 
 </details> -->
 
----
+![Linha Neon](./assets/linha-neon.svg)
 
 ## Habilidades Técnicas e Ferramentas
 
@@ -40,7 +40,7 @@ Desenvolvedor FullStack com foco em **Banco de dados SQL, Python e serviços AWS
 | **Ferramentas / IDEs** | <img src="./assets/homeassistant-svgrepo-com.svg" alt="homeassistant" width="5%"/> <img src="./assets/excel-svgrepo-com.svg" alt="excel" width="5%"/> <img src="./assets/git-svgrepo-com.svg" alt="git" width="5%"/> <img src="./assets/github-svgrepo-com.svg" alt="github" width="5%"/> <img src="./assets/vscode-svgrepo-com.svg" alt="vscode" width="5%"/> <img src="./assets/tinkercad.png" alt="tinkercad" width="5%"/>|
 | **Estudando Atualmente** | <img src="./assets/linux-svgrepo-com.svg" alt="linux" width="5%"/> <img src="./assets/docker-svgrepo-com.svg" alt="docker" width="5%"/> |
 
----
+![Linha Neon](./assets/linha-neon.svg)
 
 ## Certificações e Cursos
 <!-- Você pode colocar badges do Credly, DIO, Alura, Coursera ou listas -->
@@ -59,7 +59,7 @@ Desenvolvedor FullStack com foco em **Banco de dados SQL, Python e serviços AWS
 
 </details>
 
----
+![Linha Neon](./assets/linha-neon.svg)
 
 ## Contato
 <!-- [![LinkedIn](https://shields.io)](https://linkedin.com) -->
