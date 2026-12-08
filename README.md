@@ -37,7 +37,7 @@ Desenvolvedor FullStack com foco em **Banco de dados SQL, Python e serviços AWS
 | **Frontend / Web** | ![Web](https://skillicons.dev) |
 | **Sistemas / Cloud / DevOps** | ![Infra](https://skillicons.dev) |
 | **Banco de Dados** | ![DB](https://skillicons.dev) |
-| **Ferramentas / IDEs** | ![Tools](https://skillicons.dev) |
+| **Ferramentas / IDEs** | <img src="./assets/homeassistant-svgrepo-com.svg" alt="homeassistant" width="5%"/> |
 | **Estudando Atualmente** | ![Learning](https://skillicons.dev) |
 
 ---
