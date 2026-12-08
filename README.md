@@ -33,11 +33,11 @@ Desenvolvedor FullStack com foco em **Banco de dados SQL, Python e serviços AWS
 
 | Categoria | Tecnologias |
 | :--- | :--- |
-| **Linguagens / Frameworks** | <img src="./assets/python-svgrepo-com.svg" alt="python" width="5%"/> <img src="./assets/javascript-svgrepo-com.svg" alt="javascript" width="5%"/>|
-| **Frontend / Web** | <img src="./assets/html-svgrepo-com.svg" alt="html" width="5%"/> <img src="./assets/css-svgrepo-com.svg" alt="css" width="5%"/>|
-| **Sistemas / Cloud / DevOps** | <img src="./assets/aws-svgrepo-com.svg" alt="aws" width="5%"/> <img src="./assets/windows-applications-svgrepo-com.svg" alt="windows" width="5%"/> |
+| **Linguagens / Frameworks** | <img src="./assets/python-svgrepo-com.svg" alt="python" width="5%"/> <img src="./assets/javascript-svgrepo-com.svg" alt="javascript" width="5%"/> <img src="./assets/c-plusplus-16-svgrepo-com.svg" alt="c++" width="5%"/> <img src="./assets/nodejs-icon-svgrepo-com.svg" alt="node" width="5%"/>|
+| **Frontend / Web** | <img src="./assets/html-svgrepo-com.svg" alt="html" width="5%"/> <img src="./assets/css-svgrepo-com.svg" alt="css" width="5%"/> <img src="./assets/bootstrap-svgrepo-com.svg" alt="bootstrap" width="5%"/> <img src="./assets/react-svgrepo-com.svg" alt="react" width="5%"/>|
+| **Sistemas / Cloud / DevOps** | <img src="./assets/aws-svgrepo-com.svg" alt="aws" width="5%"/> <img src="./assets/windows-applications-svgrepo-com.svg" alt="windows" width="5%"/> <img src="./assets/arduino-svgrepo-com.svg" alt="arduino" width="5%"/> <img src="./assets/raspberry-pi-svgrepo-com.svg" alt="raspberry" width="5%"/>|
 | **Banco de Dados** | <img src="./assets/sql-svgrepo-com.svg" alt="sql" width="5%"/> <img src="./assets/mysql-svgrepo-com.svg" alt="mysql" width="5%"/>|
-| **Ferramentas / IDEs** | <img src="./assets/homeassistant-svgrepo-com.svg" alt="homeassistant" width="5%"/> |
+| **Ferramentas / IDEs** | <img src="./assets/homeassistant-svgrepo-com.svg" alt="homeassistant" width="5%"/> <img src="./assets/excel-svgrepo-com.svg" alt="excel" width="5%"/> <img src="./assets/git-svgrepo-com.svg" alt="git" width="5%"/> <img src="./assets/github-svgrepo-com.svg" alt="github" width="5%"/> <img src="./assets/vscode-svgrepo-com.svg" alt="vscode" width="5%"/> <img src="./assets/tinkercad.png" alt="tinkercad" width="5%"/>|
 | **Estudando Atualmente** | <img src="./assets/linux-svgrepo-com.svg" alt="linux" width="5%"/> <img src="./assets/docker-svgrepo-com.svg" alt="docker" width="5%"/> |
 
 ---
