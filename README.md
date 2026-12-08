@@ -12,11 +12,11 @@ Desenvolvedor FullStack com foco em **Banco de dados SQL, Python e serviços AWS
 
 | Projeto | O que faz | Link |
 | :--- | :--- | :---: |
-| **[nome-do-projeto-1]** | Descrição breve e direta do que o projeto resolve ou entrega. | [Ver repositório](https://github.com) |
-| **[nome-do-projeto-2]** | Descrição breve e direta do que o projeto resolve ou entrega. | [Ver repositório](https://github.com) |
-| **[nome-do-projeto-3]** | Descrição breve e direta do que o projeto resolve ou entrega. | [Ver repositório](https://github.com) |
+| **[API-Descarte-Consciente]** | Site que permite o gerenciamento dos pontos de descarte de lixo eletrônico no DF. | [Ver repositório](https://github.com/Kliell/DescarteConscienteDF) |
+| **[API-Loja-Games]** | API restful que gerencia o catálogo de uma loja de games. | [Ver repositório](https://github.com/Kliell/loja-games) |
+| **[Lojinha-Sapatos]** | E-Commerce de uma loja de sapatos pronta para deploy em ambiente Serverless ou tradicional na AWS. | [Ver repositório](https://github.com/Kliell/lojinhaSapatos) |
 
-<details>
+<!-- <details>
 <summary><b>Ver outros projetos</b></summary>
 <br>
 
@@ -25,7 +25,7 @@ Desenvolvedor FullStack com foco em **Banco de dados SQL, Python e serviços AWS
 | **[projeto-extra-1]** | Breve descrição do projeto secundário ou de estudo. | [Ver repositório](https://github.com) |
 | **[projeto-extra-2]** | Breve descrição do projeto secundário ou de estudo. | [Ver repositório](https://github.com) |
 
-</details>
+</details> -->
 
 ---
 
