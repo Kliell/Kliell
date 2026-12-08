@@ -1,5 +1,8 @@
 <!-- BANNER SUPERIOR (Capsule Render) -->
-![Header](https://vercel.app)
+<p align="center">
+  <img src="./assets/github-header-banner.png" alt="Banner Perfil" width="100%" />
+</p>
+
 
 Desenvolvedor FullStack com foco em **Banco de dados SQL, Python e serviços AWS**. Tenho formação em Desenvolvimento de Sistemas (Técnico) e experiência/interesse em elétrica e infraestrutura de hardware.
 
