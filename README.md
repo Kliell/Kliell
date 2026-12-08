@@ -45,9 +45,9 @@ Desenvolvedor FullStack com foco em **Banco de dados SQL, Python e serviços AWS
 ## Certificações e Cursos
 
 <!-- Você pode colocar badges do Credly, DIO, Alura, Coursera ou listas -->
-<img src="./assets/ethical-hacker.png" alt="badges"/>
-<img src="./assets/python-essentials-2.png" alt="badges"/>
-<img src="./assets/microsoft-office-specialist-excel-associate-microsoft-365-apps.png" alt="badges"/>
+<img src="./assets/ethical-hacker.png" alt="badges" width="10%"/>
+<img src="./assets/python-essentials-2.png" alt="badges" width="10%"/>
+<img src="./assets/microsoft-office-specialist-excel-associate-microsoft-365-apps.png" alt="badges" width="10%"/>
 
 <details>
 <summary><b>Ver demais cursos e formações</b></summary>
@@ -64,8 +64,8 @@ Desenvolvedor FullStack com foco em **Banco de dados SQL, Python e serviços AWS
 ## Contato
 
 <!-- [![LinkedIn](https://shields.io)](https://linkedin.com) -->
-[!<img src="./assets/github-svgrepo-com.svg" alt="github" width="5%"/>](https://github.com/Kliell)
-[!<img src="./assets/gmail-svgrepo-com.svg" alt="gmail" width="5%"/>](mailto:kevincamposliell@gmail.com)
+[!<img src="./assets/github-svgrepo-com.svg" alt="github" width="15%"/>](https://github.com/Kliell)
+[!<img src="./assets/gmail-svgrepo-com.svg" alt="gmail" width="15%"/>](mailto:kevincamposliell@gmail.com)
 
 <!-- BANNER INFERIOR (Capsule Render)
 ![Footer](https://vercel.app) -->
