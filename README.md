@@ -6,7 +6,7 @@
 
 Desenvolvedor FullStack com foco em **Banco de dados SQL, Python e serviços AWS**. Tenho formação em Desenvolvimento de Sistemas (Técnico) e experiência/interesse em elétrica e infraestrutura de hardware.
 
-![Linha Neon](./assets/linha-neon.svg)
+<img src="./assets/linha-neon.svg" alt="linha" width="100%" />
 
 ## Projetos em Destaque
 
