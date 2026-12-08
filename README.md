@@ -47,7 +47,7 @@ Desenvolvedor FullStack com foco em **Banco de dados SQL, Python e serviços AWS
 <p align="left">
     <img src="./assets/ethical-hacker.png" alt="Cisco Ethical Hacker" height="70" />
     <img src="./assets/python-essentials-2.png" alt="Cisco Python Essentials 2" height="70" />
-    <img src="./assets/microsoft-office-specialist-excel-associate-microsoft-365-apps.png" alt="Microsoft Excel Associate" height="120" />
+    <img src="./assets/microsoft-office-specialist-excel-associate-microsoft-365-apps.png" alt="Microsoft Excel Associate" height="70" />
 </p>
 <details>
 <summary><b>Ver demais cursos e formações</b></summary>
