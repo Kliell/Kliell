@@ -1,12 +1,16 @@
-<svg width="100%" height="6" xmlns="http://w3.org">
-  <style>
-    .neon-line {
-      animation: pulse 2s infinite alternate;
-    }
-    @keyframes pulse {
-      0% { fill: rgb(208, 4, 174); opacity: 0.4; }
-      100% { fill: #fe4fcf; opacity: 1; }
-    }
-  </style>
-  <rect class="neon-line" width="100%" height="4" rx="2" y="1" />
+<svg viewBox="0 0 800 6" width="100%" height="6" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cyber-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff0080">
+        <animate attributeName="stop-color" values="#ff0080;#7928ca;#00d2ff;#ff0080" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#7928ca">
+        <animate attributeName="stop-color" values="#7928ca;#00d2ff;#ff0080;#7928ca" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#00d2ff">
+        <animate attributeName="stop-color" values="#00d2ff;#ff0080;#7928ca;#00d2ff" dur="4s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="1" width="800" height="4" rx="2" fill="url(#cyber-grad)" />
 </svg>
