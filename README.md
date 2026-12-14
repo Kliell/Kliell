@@ -1,6 +1,6 @@
 <!-- BANNER SUPERIOR (Capsule Render) -->
 <p align="center">
-  <img src="./assets/github-header-banner.png" alt="Banner Perfil" width="100%" />
+  <img src="./assets/assets/cineraria_original_resized_1600x920.gif" alt="Banner Perfil" width="100%" />
 </p>
 
 
